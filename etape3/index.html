@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="fr">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Etape 3</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <div id="table_container">
+      <table id="table">
+        <thead class="table_header">
+          <tr>
+            <th class="col_number">N°</th>
+            <th class="col_text">Nom</th>
+            <th class="col_text">Prénom</th>
+            <th class="col_number">Points</th>
+            <th class="col_ohkbox">Select</th>
+          </tr>
+        </thead>
+        <tbody></tbody>
+      </table>
+      <!-- event on click slide 129 -->
+      <div id="boutons">
+        <button onclick="doInsertRowTable(99,'nom', 'prenom', 10)">
+          Ajouter
+        </button>
+        <button onclick="consoleTable()">Console Table</button>
+      </div>
+    </div>
+    <script src="script.js"></script>
+  </body>
+</html>

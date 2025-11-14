@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="fr">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Etape 2</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <div id="table_container">
+      <table id="table">
+        <thead class="table_header">
+          <tr>
+            <th class="col_number">N°</th>
+            <th class="col_text">Nom</th>
+            <th class="col_text">Prénom</th>
+            <th class="col_number">Points</th>
+            <th class="col_ohkbox">Select</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td class="col_number">1</td>
+            <td class="col_text">Nom1</td>
+            <td class="col_text">Prénom1</td>
+            <td class="col_number">5</td>
+            <td class="col_ohkbox"><input type="checkbox" /></td>
+          </tr>
+          <tr>
+            <td class="col_number">2</td>
+            <td class="col_text">Nom2</td>
+            <td class="col_text">Prénom2</td>
+            <td class="col_number">5</td>
+            <td class="col_ohkbox"><input type="checkbox" /></td>
+          </tr>
+          <tr>
+            <td class="col_number">3</td>
+            <td class="col_text">Nom3</td>
+            <td class="col_text">Prénom3</td>
+            <td class="col_number">5</td>
+            <td class="col_ohkbox"><input type="checkbox" /></td>
+          </tr>
+        </tbody>
+      </table>
+      <!-- event on click slide 129 -->
+      <div id="bouton">
+        <button onclick="doInsertRowTable(99, 'nom', 'prenom', 10)">
+          Ajouter
+        </button>
+      </div>
+    </div>
+    <script src="script.js"></script>
+  </body>
+</html>
